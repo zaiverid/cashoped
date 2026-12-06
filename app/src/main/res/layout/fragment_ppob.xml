@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cashoped_background"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="16dp"
+        android:text="@string/ppob_title"
+        android:textColor="@color/cashoped_text_primary"
+        android:textSize="20sp" />
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabLayoutPpob"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@color/cashoped_background"
+        app:tabIndicatorColor="@color/cashoped_primary"
+        app:tabMode="scrollable"
+        app:tabSelectedTextColor="@color/cashoped_primary"
+        app:tabTextColor="@color/cashoped_text_secondary" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Cashoped.TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="10dp"
+        android:hint="@string/ppob_search_hint"
+        app:startIconDrawable="@drawable/ic_search_outlined">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etSearchPpob"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPpobProducts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:padding="16dp" />
+
+    <TextView
+        android:id="@+id/tvEmptyPpob"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="@string/empty_products"
+        android:textColor="@color/cashoped_text_secondary"
+        android:visibility="gone" />
+</LinearLayout>

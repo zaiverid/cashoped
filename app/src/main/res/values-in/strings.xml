@@ -1,0 +1,266 @@
+<resources>
+    <!-- Identitas Aplikasi -->
+    <string name="app_name">Cashoped</string>
+    <string name="app_tagline">Top up game &amp; PPOB, cepat, aman, otomatis.</string>
+    <string name="app_version_label">Versi %1$s</string>
+
+    <!-- Umum -->
+    <string name="action_retry">Coba Lagi</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_confirm">Konfirmasi</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_copy">Salin</string>
+    <string name="action_continue">Lanjutkan</string>
+    <string name="action_buy_now">Beli Sekarang</string>
+    <string name="action_pay_now">Bayar Sekarang</string>
+    <string name="action_pay_again">Bayar Ulang</string>
+    <string name="action_see_all">Lihat Semua</string>
+    <string name="action_search">Cari</string>
+    <string name="copied_to_clipboard">Disalin ke papan klip</string>
+    <string name="loading">Memuat…</string>
+
+    <!-- Error & Status Kosong -->
+    <string name="error_generic">Terjadi kesalahan. Silakan coba lagi.</string>
+    <string name="error_network_offline">Tidak ada koneksi internet. Periksa jaringan Anda lalu coba lagi.</string>
+    <string name="error_session_expired">Sesi Anda telah berakhir. Silakan masuk kembali.</string>
+    <string name="error_insufficient_balance">Saldo Cashoped tidak mencukupi. Silakan isi saldo terlebih dahulu.</string>
+    <string name="error_payment_timeout">Waktu pembayaran habis. Silakan buat pesanan baru.</string>
+    <string name="error_topup_failed">Top-up gagal. Dana akan dikembalikan otomatis ke saldo Anda.</string>
+    <string name="error_invalid_input">Mohon periksa kembali data yang dimasukkan.</string>
+    <string name="empty_transactions">Belum ada transaksi</string>
+    <string name="empty_transactions_desc">Riwayat top-up game dan tagihan PPOB Anda akan muncul di sini.</string>
+    <string name="empty_products">Produk tidak ditemukan</string>
+    <string name="empty_notifications">Belum ada notifikasi</string>
+    <string name="empty_notifications_desc">Pembaruan status pesanan dan keamanan akan muncul di sini.</string>
+
+    <!-- Pemeriksaan Keamanan -->
+    <string name="security_blocked_title">Peringatan Keamanan</string>
+    <string name="security_root_detected">Perangkat ini terdeteksi dalam kondisi root atau dimodifikasi. Demi keamanan finansial, Cashoped tidak dapat dijalankan pada perangkat root.</string>
+    <string name="security_tamper_detected">Verifikasi integritas aplikasi gagal. Silakan pasang Cashoped dari sumber resmi.</string>
+    <string name="security_debugger_detected">Debugger terdeteksi. Menjalankan Cashoped dengan debugger tidak diizinkan.</string>
+    <string name="security_session_locked">Sesi terkunci karena tidak aktif. Silakan verifikasi ulang identitas Anda.</string>
+    <string name="action_exit">Keluar Aplikasi</string>
+
+    <!-- Autentikasi -->
+    <string name="auth_login_title">Masuk ke Cashoped</string>
+    <string name="auth_login_subtitle">Akses top-up game instan dan pembayaran tagihan PPOB</string>
+    <string name="auth_register_title">Buat Akun Cashoped</string>
+    <string name="auth_register_subtitle">Pembayaran digital cepat, aman, dan otomatis</string>
+    <string name="auth_email_or_phone">Email atau Nomor HP</string>
+    <string name="auth_full_name">Nama Lengkap</string>
+    <string name="auth_email">Alamat Email</string>
+    <string name="auth_phone">Nomor HP (mis. 0812xxxx)</string>
+    <string name="auth_password">Kata Sandi</string>
+    <string name="auth_confirm_password">Konfirmasi Kata Sandi</string>
+    <string name="auth_btn_login">Masuk</string>
+    <string name="auth_btn_register">Daftar Akun</string>
+    <string name="auth_btn_google">Lanjutkan dengan Google</string>
+    <string name="auth_btn_biometric">Masuk dengan Biometrik</string>
+    <string name="auth_forgot_password">Lupa Kata Sandi?</string>
+    <string name="auth_no_account">Belum punya akun? Daftar</string>
+    <string name="auth_have_account">Sudah punya akun? Masuk</string>
+    <string name="auth_forgot_sent">Instruksi atur ulang kata sandi telah dikirim jika akun terdaftar.</string>
+    <string name="auth_error_invalid_credentials">Email/nomor HP atau kata sandi salah.</string>
+    <string name="auth_error_password_mismatch">Konfirmasi kata sandi tidak cocok.</string>
+    <string name="auth_error_password_short">Kata sandi minimal 8 karakter.</string>
+    <string name="auth_error_invalid_email_phone">Masukkan email atau nomor HP Indonesia yang valid.</string>
+
+    <!-- OTP -->
+    <string name="otp_title">Verifikasi OTP</string>
+    <string name="otp_subtitle">Masukkan kode verifikasi 6 digit yang dikirim ke %1$s</string>
+    <string name="otp_hint">Kode OTP 6 digit</string>
+    <string name="otp_btn_verify">Verifikasi Kode</string>
+    <string name="otp_resend_in">Kirim ulang dalam %1$dd</string>
+    <string name="otp_btn_resend">Kirim Ulang OTP</string>
+    <string name="otp_channel_sms">Kirim lewat SMS</string>
+    <string name="otp_channel_wa">Kirim lewat WhatsApp</string>
+    <string name="otp_invalid">Masukkan 6 digit kode OTP yang valid.</string>
+
+    <!-- Navigasi Bawah -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_topup">Top Up</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Beranda / Dashboard -->
+    <string name="home_greeting">Halo, %1$s</string>
+    <string name="home_balance_label">Saldo Cashoped</string>
+    <string name="home_action_topup_saldo">Isi Saldo</string>
+    <string name="home_action_transfer">Transfer</string>
+    <string name="home_action_history">Riwayat</string>
+    <string name="home_categories_title">Layanan</string>
+    <string name="home_popular_title">Produk Populer</string>
+    <string name="home_new_title">Produk Baru</string>
+    <string name="home_promo_game_title">Top Up Game Instan</string>
+    <string name="home_promo_game_desc">Tanpa ribet, pengiriman diamond otomatis dalam hitungan detik</string>
+    <string name="home_promo_ppob_title">Bayar Tagihan Tepat Waktu</string>
+    <string name="home_promo_ppob_desc">Token PLN, paket data, PDAM &amp; tagihan internet</string>
+
+    <!-- Kategori -->
+    <string name="cat_game">Top Up Game</string>
+    <string name="cat_pulsa_data">Pulsa &amp; Data</string>
+    <string name="cat_pln">Token Listrik</string>
+    <string name="cat_pdam">PDAM</string>
+    <string name="cat_tv_internet">TV &amp; Internet</string>
+    <string name="cat_voucher">Voucher Digital</string>
+    <string name="cat_emoney">E-Money</string>
+    <string name="cat_bank_transfer">Transfer Bank</string>
+
+    <!-- Top Up Game -->
+    <string name="game_search_hint">Cari game (mis. Mobile Legends)</string>
+    <string name="game_cat_all">Semua</string>
+    <string name="game_cat_moba">MOBA</string>
+    <string name="game_cat_fps">FPS</string>
+    <string name="game_cat_rpg">RPG</string>
+    <string name="game_cat_casual">Kasual</string>
+    <string name="game_detail_title">Top Up Game</string>
+    <string name="game_user_id_label">User ID</string>
+    <string name="game_zone_id_label">Zone / Server ID</string>
+    <string name="game_user_id_hint">Masukkan User ID game Anda</string>
+    <string name="game_zone_id_hint">Masukkan Server ID</string>
+    <string name="game_select_nominal">Pilih Nominal</string>
+    <string name="game_invalid_user_id">Format User ID tidak valid untuk game ini.</string>
+    <string name="game_invalid_zone_id">Zone / Server ID wajib diisi untuk game ini.</string>
+    <string name="game_select_nominal_error">Pilih nominal top-up terlebih dahulu.</string>
+
+    <!-- PPOB -->
+    <string name="ppob_title">Tagihan &amp; Voucher</string>
+    <string name="ppob_search_hint">Cari operator atau layanan</string>
+    <string name="ppob_target_number_label">ID Pelanggan / Nomor HP</string>
+    <string name="ppob_target_meter_label">Nomor Meter / ID Pelanggan PLN</string>
+    <string name="ppob_target_hint">Masukkan nomor HP atau ID pelanggan</string>
+    <string name="ppob_invalid_target">Masukkan nomor HP atau ID pelanggan yang valid.</string>
+    <string name="ppob_tab_pulsa">Pulsa</string>
+    <string name="ppob_tab_data">Paket Data</string>
+    <string name="ppob_tab_pln">Token Listrik</string>
+    <string name="ppob_tab_pdam">PDAM</string>
+    <string name="ppob_tab_internet">TV &amp; Internet</string>
+    <string name="ppob_tab_emoney">E-Money</string>
+    <string name="ppob_tab_voucher">Voucher</string>
+    <string name="ppob_tab_bank">Transfer Bank</string>
+
+    <!-- Ringkasan & Konfirmasi -->
+    <string name="summary_product_price">Harga Produk</string>
+    <string name="summary_admin_fee">Biaya Admin</string>
+    <string name="summary_total">Total Pembayaran</string>
+    <string name="confirm_sheet_title">Konfirmasi Pesanan</string>
+    <string name="confirm_target_label">Akun Tujuan</string>
+    <string name="confirm_product_label">Produk</string>
+    <string name="confirm_payment_method">Metode Pembayaran</string>
+
+    <!-- Pembayaran & Isi Saldo -->
+    <string name="payment_title">Pembayaran</string>
+    <string name="payment_select_method">Pilih Metode Pembayaran</string>
+    <string name="payment_method_balance">Saldo Cashoped</string>
+    <string name="payment_method_qris">QRIS (Instan)</string>
+    <string name="payment_method_va_bca">Virtual Account BCA</string>
+    <string name="payment_method_va_bni">Virtual Account BNI</string>
+    <string name="payment_method_va_bri">Virtual Account BRI</string>
+    <string name="payment_method_va_mandiri">Virtual Account Mandiri</string>
+    <string name="payment_method_gopay">GoPay</string>
+    <string name="payment_method_ovo">OVO</string>
+    <string name="payment_method_dana">DANA</string>
+    <string name="payment_method_shopeepay">ShopeePay</string>
+    <string name="payment_method_retail">Alfamart / Indomaret</string>
+    <string name="payment_instruction_title">Instruksi Pembayaran</string>
+    <string name="payment_expires_in">Selesaikan pembayaran dalam %1$s</string>
+    <string name="payment_va_number">Nomor Virtual Account / Kode Bayar</string>
+    <string name="payment_scan_qris">Pindai kode QRIS ini dengan aplikasi e-wallet atau mobile banking Anda</string>
+    <string name="payment_check_status">Cek Status Pembayaran</string>
+    <string name="payment_status_waiting">Menunggu Pembayaran</string>
+    <string name="payment_status_processing">Memproses Top-Up…</string>
+    <string name="payment_status_success">Transaksi Berhasil</string>
+    <string name="payment_status_failed">Transaksi Gagal</string>
+    <string name="payment_status_expired">Pembayaran Kedaluwarsa</string>
+
+    <string name="topup_saldo_title">Isi Saldo</string>
+    <string name="topup_saldo_amount_label">Nominal Isi Saldo (IDR)</string>
+    <string name="topup_saldo_amount_hint">Min. Rp 10.000</string>
+    <string name="topup_saldo_quick_amounts">Nominal Cepat</string>
+    <string name="topup_saldo_min_error">Minimal isi saldo adalah %1$s.</string>
+    <string name="topup_saldo_max_error">Maksimal isi saldo adalah %1$s.</string>
+    <string name="topup_saldo_history_title">Riwayat Isi Saldo Terbaru</string>
+
+    <!-- Dialog PIN -->
+    <string name="pin_verify_title">Masukkan PIN Transaksi</string>
+    <string name="pin_verify_subtitle">Masukkan 6 digit PIN Cashoped untuk mengesahkan pembayaran</string>
+    <string name="pin_setup_title">Atur PIN 6 Digit</string>
+    <string name="pin_setup_subtitle">Lindungi setiap transaksi dengan PIN 6 digit</string>
+    <string name="pin_hint">PIN 6 digit</string>
+    <string name="pin_invalid">PIN salah. Silakan coba lagi.</string>
+    <string name="pin_length_error">PIN harus terdiri dari 6 angka.</string>
+    <string name="pin_saved">PIN transaksi berhasil diperbarui.</string>
+
+    <!-- Riwayat & Detail -->
+    <string name="history_title">Riwayat Transaksi</string>
+    <string name="history_tab_all">Semua</string>
+    <string name="history_tab_success">Sukses</string>
+    <string name="history_tab_pending">Pending</string>
+    <string name="history_tab_failed">Gagal</string>
+    <string name="history_export_csv">Ekspor CSV</string>
+    <string name="history_exported">Riwayat diekspor ke %1$s</string>
+    <string name="tx_detail_title">Detail Transaksi</string>
+    <string name="tx_id_label">ID Transaksi</string>
+    <string name="tx_date_label">Tanggal &amp; Waktu</string>
+    <string name="tx_status_label">Status</string>
+    <string name="tx_sn_label">Nomor Seri / Token</string>
+    <string name="tx_provider_label">Penyedia Layanan</string>
+    <string name="tx_gateway_label">Metode Pembayaran</string>
+
+    <!-- Notifikasi -->
+    <string name="notifications_title">Notifikasi</string>
+    <string name="notifications_mark_all_read">Tandai semua dibaca</string>
+    <string name="notif_channel_tx_name">Transaksi</string>
+    <string name="notif_channel_tx_desc">Konfirmasi pesanan, pengingat pembayaran, dan status top-up</string>
+
+    <!-- Profil & Pengaturan -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_edit">Ubah Profil</string>
+    <string name="profile_kyc_badge_verified">KYC Terverifikasi</string>
+    <string name="profile_kyc_badge_unverified">Akun Dasar</string>
+    <string name="profile_menu_settings">Pengaturan</string>
+    <string name="profile_menu_security">Keamanan &amp; PIN</string>
+    <string name="profile_menu_language">Bahasa</string>
+    <string name="profile_menu_about">Tentang Cashoped</string>
+    <string name="profile_menu_logout">Keluar</string>
+    <string name="profile_logout_confirm">Apakah Anda yakin ingin keluar? Token sesi lokal akan dihapus.</string>
+    <string name="profile_updated">Profil diperbarui.</string>
+
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_theme_title">Tampilan</string>
+    <string name="settings_theme_light">Terang</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_theme_system">Ikuti Sistem</string>
+    <string name="settings_notif_tx">Notifikasi Transaksi</string>
+    <string name="settings_notif_promo">Promo &amp; Diskon</string>
+    <string name="settings_clear_cache">Bersihkan Cache</string>
+    <string name="settings_cache_cleared">Cache aplikasi berhasil dibersihkan.</string>
+
+    <string name="security_title">Keamanan</string>
+    <string name="security_change_pin">PIN Transaksi (6 Digit)</string>
+    <string name="security_biometric_title">Login Biometrik</string>
+    <string name="security_biometric_desc">Gunakan sidik jari atau wajah saat masuk</string>
+    <string name="security_2fa_title">Autentikasi Dua Faktor (2FA)</string>
+    <string name="security_2fa_desc">Wajibkan verifikasi OTP untuk tindakan sensitif</string>
+    <string name="security_change_password">Ubah Kata Sandi</string>
+    <string name="security_integrity_status">Integritas Perangkat: Terlindungi</string>
+
+    <string name="language_title">Bahasa</string>
+    <string name="language_english">English</string>
+    <string name="language_indonesia">Bahasa Indonesia</string>
+    <string name="language_desc">Pilih bahasa tampilan aplikasi</string>
+
+    <string name="about_title">Tentang Cashoped</string>
+    <string name="about_disclaimer_title">Pemberitahuan Penting</string>
+    <string name="about_disclaimer_body">Cashoped adalah aplikasi klien PPOB dan top-up game independen. Seluruh transaksi diproses secara aman melalui server backend terautentikasi dan mitra pembayaran resmi.</string>
+    <string name="about_privacy_policy">Kebijakan Privasi</string>
+    <string name="about_tos">Syarat &amp; Ketentuan</string>
+    <string name="about_open_source">Keamanan &amp; Arsitektur Open Source</string>
+
+    <!-- Prompt Biometrik -->
+    <string name="biometric_prompt_title">Verifikasi Identitas</string>
+    <string name="biometric_prompt_subtitle">Gunakan biometrik Anda untuk melanjutkan</string>
+    <string name="biometric_prompt_negative">Gunakan Kata Sandi</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand & Accent -->
+    <color name="cashoped_primary">#00AA13</color>
+    <color name="cashoped_primary_dark">#00880F</color>
+    <color name="cashoped_primary_soft">#E6F7E8</color>
+    <color name="cashoped_accent">#FF6B00</color>
+    <color name="cashoped_accent_soft">#FFF0E5</color>
+
+    <!-- Surfaces & Backgrounds (Light) -->
+    <color name="cashoped_background">#FFFFFF</color>
+    <color name="cashoped_surface">#FFFFFF</color>
+    <color name="cashoped_card">#F5F5F5</color>
+    <color name="cashoped_divider">#E2E5E9</color>
+    <color name="cashoped_skeleton">#E8ECEF</color>
+
+    <!-- Status -->
+    <color name="cashoped_success">#00AA13</color>
+    <color name="cashoped_success_bg">#E6F7E8</color>
+    <color name="cashoped_danger">#D32F2F</color>
+    <color name="cashoped_danger_bg">#FDECEA</color>
+    <color name="cashoped_warning">#F57C00</color>
+    <color name="cashoped_warning_bg">#FFF4E5</color>
+
+    <!-- Typography -->
+    <color name="cashoped_text_primary">#1F2328</color>
+    <color name="cashoped_text_secondary">#656D76</color>
+    <color name="cashoped_on_primary">#FFFFFF</color>
+    <color name="cashoped_on_accent">#FFFFFF</color>
+    <color name="cashoped_nav_inactive">#656D76</color>
+</resources>

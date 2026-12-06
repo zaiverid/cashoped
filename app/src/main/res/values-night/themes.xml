@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Cashoped" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cashoped_primary</item>
+        <item name="colorPrimaryVariant">@color/cashoped_primary_dark</item>
+        <item name="colorOnPrimary">@color/cashoped_on_primary</item>
+        <item name="colorSecondary">@color/cashoped_accent</item>
+        <item name="colorSecondaryVariant">@color/cashoped_accent</item>
+        <item name="colorOnSecondary">@color/cashoped_on_accent</item>
+        <item name="android:colorBackground">@color/cashoped_background</item>
+        <item name="colorSurface">@color/cashoped_surface</item>
+        <item name="colorOnSurface">@color/cashoped_text_primary</item>
+        <item name="colorError">@color/cashoped_danger</item>
+        <item name="android:statusBarColor">@color/cashoped_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/cashoped_background</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="materialButtonStyle">@style/Widget.Cashoped.Button</item>
+        <item name="textInputStyle">@style/Widget.Cashoped.TextInputLayout</item>
+    </style>
+
+    <style name="Theme.Cashoped.NoActionBar" parent="Theme.Cashoped" />
+</resources>

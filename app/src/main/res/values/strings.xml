@@ -1,0 +1,266 @@
+<resources>
+    <!-- App Identity -->
+    <string name="app_name">Cashoped</string>
+    <string name="app_tagline">Game top-up &amp; bill payments, fast, secure, automated.</string>
+    <string name="app_version_label">Version %1$s</string>
+
+    <!-- Common -->
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_save">Save</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_buy_now">Buy Now</string>
+    <string name="action_pay_now">Pay Now</string>
+    <string name="action_pay_again">Pay Again</string>
+    <string name="action_see_all">See All</string>
+    <string name="action_search">Search</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="loading">Loading…</string>
+
+    <!-- Errors & Empty States -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network_offline">No internet connection. Check your network and try again.</string>
+    <string name="error_session_expired">Your session has expired. Please sign in again.</string>
+    <string name="error_insufficient_balance">Insufficient Cashoped balance. Please top up your balance first.</string>
+    <string name="error_payment_timeout">Payment time expired. Please create a new order.</string>
+    <string name="error_topup_failed">Top-up failed. Refund will be processed automatically to your balance.</string>
+    <string name="error_invalid_input">Please check your input fields.</string>
+    <string name="empty_transactions">No transactions yet</string>
+    <string name="empty_transactions_desc">Your game top-ups and bill payments will appear here.</string>
+    <string name="empty_products">No products found</string>
+    <string name="empty_notifications">No notifications</string>
+    <string name="empty_notifications_desc">Order updates and security alerts will appear here.</string>
+
+    <!-- Security Checks -->
+    <string name="security_blocked_title">Security Alert</string>
+    <string name="security_root_detected">This device appears to be rooted or modified. For your financial safety, Cashoped cannot run on rooted devices.</string>
+    <string name="security_tamper_detected">Application integrity verification failed. Please install Cashoped from Google Play.</string>
+    <string name="security_debugger_detected">Debugger detected. Running Cashoped with an attached debugger is restricted.</string>
+    <string name="security_session_locked">Session timed out due to inactivity. Please verify your identity.</string>
+    <string name="action_exit">Exit App</string>
+
+    <!-- Auth -->
+    <string name="auth_login_title">Sign In to Cashoped</string>
+    <string name="auth_login_subtitle">Access instant game top-up and bill payments</string>
+    <string name="auth_register_title">Create Cashoped Account</string>
+    <string name="auth_register_subtitle">Fast, secure, and automated digital payments</string>
+    <string name="auth_email_or_phone">Email or Phone Number</string>
+    <string name="auth_full_name">Full Name</string>
+    <string name="auth_email">Email Address</string>
+    <string name="auth_phone">Phone Number (e.g. 0812xxxx)</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_confirm_password">Confirm Password</string>
+    <string name="auth_btn_login">Sign In</string>
+    <string name="auth_btn_register">Create Account</string>
+    <string name="auth_btn_google">Continue with Google</string>
+    <string name="auth_btn_biometric">Sign in with Biometrics</string>
+    <string name="auth_forgot_password">Forgot Password?</string>
+    <string name="auth_no_account">Don\'t have an account? Sign Up</string>
+    <string name="auth_have_account">Already have an account? Sign In</string>
+    <string name="auth_forgot_sent">Password reset instructions sent if the account exists.</string>
+    <string name="auth_error_invalid_credentials">Invalid email/phone or password.</string>
+    <string name="auth_error_password_mismatch">Passwords do not match.</string>
+    <string name="auth_error_password_short">Password must be at least 8 characters.</string>
+    <string name="auth_error_invalid_email_phone">Enter a valid email or Indonesian phone number.</string>
+
+    <!-- OTP -->
+    <string name="otp_title">Verify OTP</string>
+    <string name="otp_subtitle">Enter the 6-digit verification code sent to %1$s</string>
+    <string name="otp_hint">6-digit OTP code</string>
+    <string name="otp_btn_verify">Verify Code</string>
+    <string name="otp_resend_in">Resend code in %1$ds</string>
+    <string name="otp_btn_resend">Resend OTP</string>
+    <string name="otp_channel_sms">Send via SMS</string>
+    <string name="otp_channel_wa">Send via WhatsApp</string>
+    <string name="otp_invalid">Please enter a valid 6-digit code.</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_topup">Top Up</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_greeting">Hello, %1$s</string>
+    <string name="home_balance_label">Cashoped Balance</string>
+    <string name="home_action_topup_saldo">Top Up</string>
+    <string name="home_action_transfer">Transfer</string>
+    <string name="home_action_history">History</string>
+    <string name="home_categories_title">Services</string>
+    <string name="home_popular_title">Popular Products</string>
+    <string name="home_new_title">New Arrivals</string>
+    <string name="home_promo_game_title">Game Top-Up Instant</string>
+    <string name="home_promo_game_desc">Zero hassle, automatic diamond delivery in seconds</string>
+    <string name="home_promo_ppob_title">Pay Bills On Time</string>
+    <string name="home_promo_ppob_desc">PLN tokens, data plans, PDAM &amp; internet bills</string>
+
+    <!-- Categories -->
+    <string name="cat_game">Game Top Up</string>
+    <string name="cat_pulsa_data">Mobile &amp; Data</string>
+    <string name="cat_pln">PLN Token</string>
+    <string name="cat_pdam">PDAM Water</string>
+    <string name="cat_tv_internet">TV &amp; Internet</string>
+    <string name="cat_voucher">Digital Voucher</string>
+    <string name="cat_emoney">E-Money</string>
+    <string name="cat_bank_transfer">Bank Transfer</string>
+
+    <!-- Game Top Up -->
+    <string name="game_search_hint">Search games (e.g. Mobile Legends)</string>
+    <string name="game_cat_all">All</string>
+    <string name="game_cat_moba">MOBA</string>
+    <string name="game_cat_fps">FPS</string>
+    <string name="game_cat_rpg">RPG</string>
+    <string name="game_cat_casual">Casual</string>
+    <string name="game_detail_title">Top Up Game</string>
+    <string name="game_user_id_label">User ID</string>
+    <string name="game_zone_id_label">Zone / Server ID</string>
+    <string name="game_user_id_hint">Enter your in-game User ID</string>
+    <string name="game_zone_id_hint">Enter Server ID</string>
+    <string name="game_select_nominal">Select Nominal</string>
+    <string name="game_invalid_user_id">Invalid User ID format for this game.</string>
+    <string name="game_invalid_zone_id">Zone / Server ID is required for this game.</string>
+    <string name="game_select_nominal_error">Please select a top-up nominal first.</string>
+
+    <!-- PPOB -->
+    <string name="ppob_title">Bills &amp; Vouchers</string>
+    <string name="ppob_search_hint">Search operator or biller</string>
+    <string name="ppob_target_number_label">Customer ID / Phone Number</string>
+    <string name="ppob_target_meter_label">PLN Meter / Customer ID</string>
+    <string name="ppob_target_hint">Enter phone or customer number</string>
+    <string name="ppob_invalid_target">Please enter a valid customer or phone number.</string>
+    <string name="ppob_tab_pulsa">Mobile Credit</string>
+    <string name="ppob_tab_data">Data Plan</string>
+    <string name="ppob_tab_pln">PLN Token</string>
+    <string name="ppob_tab_pdam">PDAM</string>
+    <string name="ppob_tab_internet">TV &amp; Internet</string>
+    <string name="ppob_tab_emoney">E-Money</string>
+    <string name="ppob_tab_voucher">Vouchers</string>
+    <string name="ppob_tab_bank">Bank Transfer</string>
+
+    <!-- Price Summary & Confirmation -->
+    <string name="summary_product_price">Product Price</string>
+    <string name="summary_admin_fee">Admin Fee</string>
+    <string name="summary_total">Total Payment</string>
+    <string name="confirm_sheet_title">Order Confirmation</string>
+    <string name="confirm_target_label">Target Account</string>
+    <string name="confirm_product_label">Product</string>
+    <string name="confirm_payment_method">Payment Method</string>
+
+    <!-- Payment & Top Up Saldo -->
+    <string name="payment_title">Payment</string>
+    <string name="payment_select_method">Select Payment Method</string>
+    <string name="payment_method_balance">Cashoped Balance</string>
+    <string name="payment_method_qris">QRIS (Instant)</string>
+    <string name="payment_method_va_bca">BCA Virtual Account</string>
+    <string name="payment_method_va_bni">BNI Virtual Account</string>
+    <string name="payment_method_va_bri">BRI Virtual Account</string>
+    <string name="payment_method_va_mandiri">Mandiri Virtual Account</string>
+    <string name="payment_method_gopay">GoPay</string>
+    <string name="payment_method_ovo">OVO</string>
+    <string name="payment_method_dana">DANA</string>
+    <string name="payment_method_shopeepay">ShopeePay</string>
+    <string name="payment_method_retail">Alfamart / Indomaret</string>
+    <string name="payment_instruction_title">Payment Instructions</string>
+    <string name="payment_expires_in">Complete payment within %1$s</string>
+    <string name="payment_va_number">Virtual Account / Payment Code</string>
+    <string name="payment_scan_qris">Scan this QRIS code with any supported e-wallet or mobile banking app</string>
+    <string name="payment_check_status">Check Payment Status</string>
+    <string name="payment_status_waiting">Waiting for Payment</string>
+    <string name="payment_status_processing">Processing Top-Up…</string>
+    <string name="payment_status_success">Transaction Successful</string>
+    <string name="payment_status_failed">Transaction Failed</string>
+    <string name="payment_status_expired">Payment Expired</string>
+
+    <string name="topup_saldo_title">Top Up Balance</string>
+    <string name="topup_saldo_amount_label">Top-Up Amount (IDR)</string>
+    <string name="topup_saldo_amount_hint">Min. Rp 10.000</string>
+    <string name="topup_saldo_quick_amounts">Quick Amount</string>
+    <string name="topup_saldo_min_error">Minimum top-up amount is %1$s.</string>
+    <string name="topup_saldo_max_error">Maximum top-up amount is %1$s.</string>
+    <string name="topup_saldo_history_title">Recent Balance Top-Ups</string>
+
+    <!-- PIN Dialog -->
+    <string name="pin_verify_title">Enter Transaction PIN</string>
+    <string name="pin_verify_subtitle">Enter your 6-digit Cashoped PIN to authorize this payment</string>
+    <string name="pin_setup_title">Set 6-Digit PIN</string>
+    <string name="pin_setup_subtitle">Protect every transaction with a 6-digit PIN</string>
+    <string name="pin_hint">6-digit PIN</string>
+    <string name="pin_invalid">Incorrect PIN. Please try again.</string>
+    <string name="pin_length_error">PIN must be exactly 6 digits.</string>
+    <string name="pin_saved">Transaction PIN updated successfully.</string>
+
+    <!-- History & Detail -->
+    <string name="history_title">Transaction History</string>
+    <string name="history_tab_all">All</string>
+    <string name="history_tab_success">Success</string>
+    <string name="history_tab_pending">Pending</string>
+    <string name="history_tab_failed">Failed</string>
+    <string name="history_export_csv">Export CSV</string>
+    <string name="history_exported">History exported to %1$s</string>
+    <string name="tx_detail_title">Transaction Details</string>
+    <string name="tx_id_label">Transaction ID</string>
+    <string name="tx_date_label">Date &amp; Time</string>
+    <string name="tx_status_label">Status</string>
+    <string name="tx_sn_label">Serial Number / Token</string>
+    <string name="tx_provider_label">Provider</string>
+    <string name="tx_gateway_label">Payment Method</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_mark_all_read">Mark all read</string>
+    <string name="notif_channel_tx_name">Transactions</string>
+    <string name="notif_channel_tx_desc">Order confirmations, payment reminders, and top-up status</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_kyc_badge_verified">KYC Verified</string>
+    <string name="profile_kyc_badge_unverified">Basic Account</string>
+    <string name="profile_menu_settings">Settings</string>
+    <string name="profile_menu_security">Security &amp; PIN</string>
+    <string name="profile_menu_language">Language</string>
+    <string name="profile_menu_about">About Cashoped</string>
+    <string name="profile_menu_logout">Sign Out</string>
+    <string name="profile_logout_confirm">Are you sure you want to sign out? Local session tokens will be cleared.</string>
+    <string name="profile_updated">Profile updated.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme_title">Appearance</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">System Default</string>
+    <string name="settings_notif_tx">Transaction Alerts</string>
+    <string name="settings_notif_promo">Promotions &amp; Discounts</string>
+    <string name="settings_clear_cache">Clear Cache</string>
+    <string name="settings_cache_cleared">Application cache cleared.</string>
+
+    <string name="security_title">Security</string>
+    <string name="security_change_pin">Transaction PIN (6-Digit)</string>
+    <string name="security_biometric_title">Biometric Login</string>
+    <string name="security_biometric_desc">Use fingerprint or face unlock on sign in</string>
+    <string name="security_2fa_title">Two-Factor Authentication (2FA)</string>
+    <string name="security_2fa_desc">Require OTP verification for sensitive actions</string>
+    <string name="security_change_password">Change Password</string>
+    <string name="security_integrity_status">Device Integrity: Protected</string>
+
+    <string name="language_title">Language</string>
+    <string name="language_english">English</string>
+    <string name="language_indonesia">Bahasa Indonesia</string>
+    <string name="language_desc">Choose your preferred display language</string>
+
+    <string name="about_title">About Cashoped</string>
+    <string name="about_disclaimer_title">Important Notice</string>
+    <string name="about_disclaimer_body">Cashoped is an independent PPOB and game top-up client. All transactions are processed securely through an authenticated backend server and licensed payment partners.</string>
+    <string name="about_privacy_policy">Privacy Policy</string>
+    <string name="about_tos">Terms of Service</string>
+    <string name="about_open_source">Security &amp; Open Source Architecture</string>
+
+    <!-- Biometric Prompt -->
+    <string name="biometric_prompt_title">Verify Identity</string>
+    <string name="biometric_prompt_subtitle">Use your biometric credential to continue</string>
+    <string name="biometric_prompt_negative">Use Password</string>
+</resources>
